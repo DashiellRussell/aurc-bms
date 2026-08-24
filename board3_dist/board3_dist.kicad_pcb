@@ -205334,7 +205334,7 @@
 			)
 		)
 	)
-	(gr_text "EM_FC"
+	(gr_text "PYRO"
 		(at 184 65 90)
 		(layer "F.SilkS" knockout)
 		(uuid "5bb1666c-5dfd-4231-a3cd-d7f1cd50d93a")
@@ -205346,7 +205346,7 @@
 			)
 		)
 	)
-	(gr_text "PYRO"
+	(gr_text "EM_FC"
 		(at 184 73 90)
 		(layer "F.SilkS" knockout)
 		(uuid "5e0299ab-905a-46c1-b9ef-202b7f2c6758")
@@ -205358,7 +205358,7 @@
 			)
 		)
 	)
-	(gr_text "RR3+"
+	(gr_text "PYRO"
 		(at 115.866805 65 270)
 		(layer "F.SilkS" knockout)
 		(uuid "025103ba-c904-4918-8aa0-9c1be578e62e")
@@ -205370,7 +205370,7 @@
 			)
 		)
 	)
-	(gr_text "PYRO"
+	(gr_text "RR3+"
 		(at 115.866805 73 270)
 		(layer "F.SilkS" knockout)
 		(uuid "cf7a15fb-8b93-407c-b78a-f5a665703d13")
