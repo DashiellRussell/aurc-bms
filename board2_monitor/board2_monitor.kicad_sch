@@ -4,6 +4,12 @@
 	(generator_version "10.0")
 	(uuid "0563ab3f-97cb-426a-88d1-264bb4667834")
 	(paper "A4")
+	(title_block
+		(title "AURC Avionics - Switchband - BMS")
+		(rev "1")
+		(company "UNSW Rocketry")
+		(comment 1 "Designed by Dashiell Russell")
+	)
 	(lib_symbols
 		(symbol "Connector:Screw_Terminal_01x08"
 			(pin_names

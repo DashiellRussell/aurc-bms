@@ -5,8 +5,10 @@
 	(uuid "fa946a71-7cb7-43a5-8f7f-0cd36b547fb9")
 	(paper "A4")
 	(title_block
-		(title "AURC BMS — Nose Cone")
+		(title "AURC Avionics - Nose Cone - BMS")
+		(rev "1")
 		(company "UNSW Rocketry")
+		(comment 1 "Designed by Dashiell Russell")
 	)
 	(lib_symbols
 		(symbol "BMS:BH-18650-B6AA007"
